@@ -9,5 +9,8 @@ Welcome to the Grideye-eval_kit_0-3_0-for-python3 wiki!
 > The code is easy to understand. Get data from serial port and then show then on GUI. 
 > I have add the protocal file to this project. please fell free to look them.
 > I have modify the readline funtion to let it work in python3. And modify some bug. I have test it with my arduino. Please check the arduino code and then test it.
-
+Here is the test image:
+![hardware part](https://github.com/watershade/Grideye-eval_kit_0-3_0-for-python3/blob/master/test_image/v1.1/hardware.jpg)
+![software part 1](https://github.com/watershade/Grideye-eval_kit_0-3_0-for-python3/blob/master/test_image/v1.1/softwareware.jpg)
+![software part 2](https://github.com/watershade/Grideye-eval_kit_0-3_0-for-python3/blob/master/test_image/v1.1/windows-1.jpg)
 
